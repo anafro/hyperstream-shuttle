@@ -1,0 +1,24 @@
+[project]
+name = "hyperstream-shuttle"
+version = "0.0.0-dev"
+description = "An event protocol translator for Hyperstream."
+authors = [
+  { name = "Anatoly Frolov (anafro)", email = "anatolyfroloff@gmail.com" },
+]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.13,<4"
+dependencies = [
+  "aiohttp (>=3.13.3,<4.0.0)",
+  "shhh (==0.0.0.*)",
+  "python-socketio[aiohttp] (>=5.16.1,<6.0.0)",
+  "python-socketio-stubs (>=5.16.1.0.20260211,<6.0.0.0.0)",
+  "bourgade (>=1.1.6,<2.0.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.dependencies]
